@@ -18,9 +18,9 @@ import os
 import streamlit as st
 import tempfile
 
-from dotenv import load_dotenv
-
-load_dotenv()
+# from dotenv import load_dotenv
+#
+# load_dotenv()
 
 # 제목
 st.title('ChatPDF')
@@ -58,7 +58,8 @@ if uploaded_file is not None:
         model='text-embedding-3-large',
         dimensions=1024
     )
-
+    import chromadb
+    chromadb.api.client.SharedSystemClient.clear_system_cache()
     # Chroma DB
     db = Chroma.from_documents(texts, embedding_model)
 
