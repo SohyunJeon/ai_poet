@@ -1,0 +1,13 @@
+streamlit==1.42.2
+langchain==0.3.20
+langchain-community==0.3.18
+langchain-core==0.3.45
+langchain-openai==0.3.7
+langchain-chroma==0.2.2
+langchain-text-splitters==0.3.6
+langchainhub==0.1.15
+chromadb==0.6.3
+pypdf==4.2.0
+openai==1.66.3
+pysqlite3-binary==0.5.2.post4
+python-dotenv==1.0.1
